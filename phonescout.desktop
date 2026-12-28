@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PhoneScout
+Comment=OSINT Telephone Intelligence
+Exec=/home/nexo/Descargas/PhoneScout-Desktop/run.sh
+Path=/home/nexo/Descargas/PhoneScout-Desktop
+Icon=applications-science
+Terminal=false
+Categories=Utility;Security;
+
